@@ -1,3 +1,5 @@
+
+
 # MDToolbox
 
 MDToolbox is a MATLAB/Octave toolbox for statistical analysis of
@@ -27,7 +29,7 @@ Docker image for MDToolbox is available.
 The following single line command starts Octave ready for use with MDToolbox.
 
 ```sh
-$ docker run -it --rm -v $(pwd):/home/jovyan/work ymatsunaga/octave octave
+$ docker run -it --rm -v $(pwd):/home/jovyan/work ymatsunaga/mdtoolbox octave
 ```
 
 For details, see [the documentation](http://mdtoolbox.readthedocs.io/en/latest/introduction.html#docker-image-for-mdtoolbox).
@@ -91,4 +93,3 @@ This toolbox is now being ported into Julia https://github.com/ymatsunaga/MDTool
 ## Developer
 
 Yasuhiro Matsunaga ymatsunaga@mail.saitama-u.ac.jp
-
